@@ -115,17 +115,6 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <Mail className="w-3.5 h-3.5 text-brand-blue" />
             Request Updated Copy via Direct Email
           </a>
-
-          {/* Verification Badge */}
-          <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-xs text-emerald-800 flex items-start gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-            <div className="space-y-0.5">
-              <span className="font-semibold block text-emerald-900">Official Candidate Resume Active</span>
-              <p className="text-[11px] text-emerald-700 leading-normal">
-                Uploaded and verified as <code className="font-mono text-emerald-900 font-semibold">{PORTFOLIO_DATA.personal.resumeFileName}</code>. Ready for immediate recruiter download and ATS review.
-              </p>
-            </div>
-          </div>
         </div>
 
         {/* Footer */}
