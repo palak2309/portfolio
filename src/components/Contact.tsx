@@ -112,14 +112,14 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
     <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       {/* Section Header */}
       <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-violet/10 border border-brand-violet/30 text-xs font-mono text-brand-purple">
+        <div className="glow-badge inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-mono font-semibold">
           <MessageSquare className="w-3.5 h-3.5" />
           <span>Direct Communication</span>
         </div>
-        <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+        <h2 className="text-3xl sm:text-4xl font-bold text-ink-950 tracking-tight">
           Get in <span className="text-gradient-purple-blue">Touch</span>
         </h2>
-        <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
+        <p className="text-ink-700 text-sm sm:text-base leading-relaxed">
           Open to discuss full-time roles, software developer trainee opportunities, technical interviews, and collaborative engineering initiatives.
         </p>
       </div>
@@ -128,28 +128,29 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
         
         {/* Left Column: Direct Contact Details & Links (5 cols) */}
         <div className="lg:col-span-5 space-y-5">
-          <div className="glow-card rounded-2xl p-6 sm:p-7 border border-slate-800 space-y-6">
-            <h3 className="text-lg font-bold text-white flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-brand-blue"></span>
+          <div className="glow-card rounded-3xl p-6 sm:p-7 border border-pastel-rose/70 bg-gradient-to-b from-white to-pastel-blush/20 space-y-6 overflow-hidden">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-pastel-rose to-pastel-lavender"></div>
+            <h3 className="text-lg font-bold text-ink-950 flex items-center gap-2">
+              <span className="w-2.5 h-2.5 rounded-full bg-brand-pink"></span>
               Contact Information
             </h3>
 
             {/* Email Card */}
-            <div className="p-4 rounded-xl bg-navy-850/80 border border-slate-800 space-y-2">
-              <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">
+            <div className="p-4 rounded-2xl bg-white/90 border border-pastel-blush space-y-2 shadow-xs">
+              <span className="text-[11px] font-mono uppercase tracking-wider text-ink-600 block">
                 Primary Email
               </span>
               <div className="flex items-center justify-between gap-2">
                 <a
                   href={`mailto:${personal.email}`}
-                  className="text-sm font-semibold text-white hover:text-brand-purple transition-colors truncate"
+                  className="text-sm font-semibold text-ink-950 hover:text-brand-pinkDeep transition-colors truncate"
                   title="Click to email Palak Pathan"
                 >
                   {personal.email}
                 </a>
                 <button
                   onClick={() => handleCopy('email', personal.email)}
-                  className="p-1.5 rounded-lg bg-navy-800 text-slate-300 hover:text-white transition-colors flex-shrink-0"
+                  className="p-1.5 rounded-lg bg-pastel-blush/40 text-brand-pinkDeep hover:bg-pastel-blush/70 transition-colors flex-shrink-0"
                   title="Copy email address"
                   aria-label="Copy email"
                 >
@@ -157,29 +158,29 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                 </button>
               </div>
               {copiedEmail && (
-                <span className="text-[10px] text-emerald-400 font-mono flex items-center gap-1">
-                  <CheckCircle2 className="w-3 h-3" /> Copied to clipboard!
+                <span className="text-[10px] text-emerald-700 font-mono font-semibold flex items-center gap-1">
+                  <CheckCircle2 className="w-3 h-3 text-emerald-600" /> Copied to clipboard!
                 </span>
               )}
             </div>
 
             {/* Phone Card */}
-            <div className="p-4 rounded-xl bg-navy-850/80 border border-slate-800 space-y-2">
-              <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">
+            <div className="p-4 rounded-2xl bg-white/90 border border-pastel-lavender space-y-2 shadow-xs">
+              <span className="text-[11px] font-mono uppercase tracking-wider text-ink-600 block">
                 Phone Number
               </span>
               <div className="flex items-center justify-between gap-2">
                 <a
                   href={`tel:${personal.phone.replace(/\s+/g, '')}`}
-                  className="flex items-center gap-2 text-sm font-semibold text-white hover:text-brand-blue transition-colors font-mono"
+                  className="flex items-center gap-2 text-sm font-semibold text-ink-950 hover:text-brand-purple transition-colors font-mono"
                   title="Click to call Palak Pathan"
                 >
-                  <Phone className="w-4 h-4 text-brand-blue flex-shrink-0" />
+                  <Phone className="w-4 h-4 text-brand-purple flex-shrink-0" />
                   <span>{personal.phone}</span>
                 </a>
                 <button
                   onClick={() => handleCopy('phone', personal.phone)}
-                  className="p-1.5 rounded-lg bg-navy-800 text-slate-300 hover:text-white transition-colors flex-shrink-0"
+                  className="p-1.5 rounded-lg bg-pastel-lavender/50 text-brand-purple hover:bg-pastel-lavender/80 transition-colors flex-shrink-0"
                   title="Copy phone number"
                   aria-label="Copy phone"
                 >
@@ -187,19 +188,19 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                 </button>
               </div>
               {copiedPhone && (
-                <span className="text-[10px] text-emerald-400 font-mono flex items-center gap-1">
-                  <CheckCircle2 className="w-3 h-3" /> Copied to clipboard!
+                <span className="text-[10px] text-emerald-700 font-mono font-semibold flex items-center gap-1">
+                  <CheckCircle2 className="w-3 h-3 text-emerald-600" /> Copied to clipboard!
                 </span>
               )}
             </div>
 
             {/* Location Card */}
-            <div className="p-4 rounded-xl bg-navy-850/80 border border-slate-800 space-y-1">
-              <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block">
+            <div className="p-4 rounded-2xl bg-white/90 border border-pastel-peach space-y-1 shadow-xs">
+              <span className="text-[11px] font-mono uppercase tracking-wider text-ink-600 block">
                 Work & Residence Location
               </span>
-              <div className="flex items-center gap-2 text-sm text-slate-200">
-                <MapPin className="w-4 h-4 text-rose-400 flex-shrink-0" />
+              <div className="flex items-center gap-2 text-sm text-ink-900">
+                <MapPin className="w-4 h-4 text-brand-peachDeep flex-shrink-0" />
                 <span className="font-medium">{personal.location}</span>
               </div>
             </div>
@@ -208,7 +209,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
             <div className="pt-2">
               <a
                 href={`mailto:${personal.email}?subject=Opportunity%20Inquiry%20-%20Palak%20Pathan`}
-                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-xs text-white bg-gradient-to-r from-brand-violet to-brand-blue hover:from-brand-purple hover:to-brand-cyan shadow-glow-purple transition-all active:scale-98"
+                className="btn-primary w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-xs active:scale-98"
               >
                 <Mail className="w-4 h-4" />
                 <span>Email Me Directly via Client</span>
@@ -216,8 +217,8 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
             </div>
 
             {/* Social & Professional Links */}
-            <div className="pt-4 border-t border-slate-800 space-y-2">
-              <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block mb-2">
+            <div className="pt-4 border-t border-pastel-blush/60 space-y-2">
+              <span className="text-[11px] font-mono uppercase tracking-wider text-ink-600 block mb-2">
                 Connected Profiles
               </span>
               
@@ -226,13 +227,13 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                   href={personal.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-800 text-slate-200 hover:text-white text-xs transition-colors group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-pastel-blush/25 border border-pastel-blush text-ink-900 hover:text-brand-pinkDeep text-xs font-semibold transition-colors group shadow-xs"
                 >
                   <span className="flex items-center gap-2">
-                    <GithubIcon className="w-4 h-4 text-brand-purple" />
+                    <GithubIcon className="w-4 h-4 text-brand-pink" />
                     <span>GitHub</span>
                   </span>
-                  <ExternalLink className="w-3 h-3 text-slate-500 group-hover:text-white" />
+                  <ExternalLink className="w-3 h-3 text-ink-500 group-hover:text-brand-pinkDeep" />
                 </a>
 
                 {personal.linkedinUrl ? (
@@ -240,24 +241,24 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                     href={personal.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between p-3 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-800 text-slate-200 hover:text-brand-blue text-xs transition-colors group"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-pastel-blue/35 border border-pastel-blue text-ink-900 hover:text-brand-blue text-xs font-semibold transition-colors group shadow-xs"
                   >
                     <span className="flex items-center gap-2">
                       <LinkedinIcon className="w-4 h-4 text-brand-blue" />
                       <span>LinkedIn</span>
                     </span>
-                    <ExternalLink className="w-3 h-3 text-slate-500 group-hover:text-white" />
+                    <ExternalLink className="w-3 h-3 text-ink-500 group-hover:text-brand-blue" />
                   </a>
                 ) : (
                   <button
                     onClick={onOpenLinkedInModal}
-                    className="flex items-center justify-between p-3 rounded-xl bg-navy-850 hover:bg-navy-800 border border-slate-800 text-slate-200 hover:text-brand-blue text-xs transition-colors group text-left"
+                    className="flex items-center justify-between p-3 rounded-xl bg-white hover:bg-pastel-blue/35 border border-pastel-blue text-ink-900 hover:text-brand-blue text-xs font-semibold transition-colors group text-left shadow-xs"
                   >
                     <span className="flex items-center gap-2">
                       <LinkedinIcon className="w-4 h-4 text-brand-blue" />
                       <span>LinkedIn</span>
                     </span>
-                    <span className="text-[9px] font-mono bg-blue-500/10 text-blue-400 px-1.5 py-0.5 rounded border border-blue-500/20">
+                    <span className="text-[9px] font-mono bg-pastel-blue/50 text-brand-blue px-1.5 py-0.5 rounded border border-pastel-blue">
                       Info
                     </span>
                   </button>
@@ -270,13 +271,14 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
 
         {/* Right Column: Functional Contact Form (7 cols) */}
         <div className="lg:col-span-7">
-          <div className="glow-card rounded-2xl p-6 sm:p-8 border border-slate-800 space-y-6">
+          <div className="glow-card rounded-3xl p-6 sm:p-8 border border-pastel-lavender bg-gradient-to-b from-white to-pastel-lavender/20 space-y-6 overflow-hidden">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-pastel-lavender via-pastel-rose to-pastel-peach"></div>
             <div>
-              <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                <Send className="w-4 h-4 text-brand-purple" />
+              <h3 className="text-lg font-bold text-ink-950 flex items-center gap-2">
+                <Send className="w-4 h-4 text-brand-pink" />
                 Send a Message
               </h3>
-              <p className="text-xs text-slate-400 mt-1">
+              <p className="text-xs text-ink-700 mt-1">
                 Fill out the form below. Messages are processed cleanly with zero simulated delivery tricks.
               </p>
             </div>
@@ -285,8 +287,8 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {/* Name */}
                 <div className="space-y-1.5">
-                  <label htmlFor="name" className="text-xs font-mono text-slate-300 block">
-                    Your Name <span className="text-rose-400">*</span>
+                  <label htmlFor="name" className="text-xs font-mono text-ink-800 font-medium block">
+                    Your Name <span className="text-brand-pinkDeep">*</span>
                   </label>
                   <input
                     id="name"
@@ -295,14 +297,14 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     placeholder="e.g. Jane Doe"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-navy-850 border border-slate-800 focus:border-brand-purple focus:ring-1 focus:ring-brand-purple text-white text-xs placeholder:text-slate-500 transition-colors"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-pastel-cream border border-pastel-lavender focus:border-brand-pink focus:ring-2 focus:ring-pastel-blush focus:outline-none text-ink-950 text-xs placeholder:text-ink-500 transition-colors"
                   />
                 </div>
 
                 {/* Email */}
                 <div className="space-y-1.5">
-                  <label htmlFor="email" className="text-xs font-mono text-slate-300 block">
-                    Your Email <span className="text-rose-400">*</span>
+                  <label htmlFor="email" className="text-xs font-mono text-ink-800 font-medium block">
+                    Your Email <span className="text-brand-pinkDeep">*</span>
                   </label>
                   <input
                     id="email"
@@ -311,14 +313,14 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     placeholder="e.g. recruiter@company.com"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-navy-850 border border-slate-800 focus:border-brand-purple focus:ring-1 focus:ring-brand-purple text-white text-xs placeholder:text-slate-500 transition-colors"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-pastel-cream border border-pastel-lavender focus:border-brand-pink focus:ring-2 focus:ring-pastel-blush focus:outline-none text-ink-950 text-xs placeholder:text-ink-500 transition-colors"
                   />
                 </div>
               </div>
 
               {/* Subject */}
               <div className="space-y-1.5">
-                <label htmlFor="subject" className="text-xs font-mono text-slate-300 block">
+                <label htmlFor="subject" className="text-xs font-mono text-ink-800 font-medium block">
                   Subject / Position
                 </label>
                 <input
@@ -327,14 +329,14 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                   value={formData.subject}
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                   placeholder="e.g. Software Developer Trainee Interview"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-navy-850 border border-slate-800 focus:border-brand-purple focus:ring-1 focus:ring-brand-purple text-white text-xs placeholder:text-slate-500 transition-colors"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-pastel-cream border border-pastel-lavender focus:border-brand-pink focus:ring-2 focus:ring-pastel-blush focus:outline-none text-ink-950 text-xs placeholder:text-ink-500 transition-colors"
                 />
               </div>
 
               {/* Message */}
               <div className="space-y-1.5">
-                <label htmlFor="message" className="text-xs font-mono text-slate-300 block">
-                  Your Message <span className="text-rose-400">*</span>
+                <label htmlFor="message" className="text-xs font-mono text-ink-800 font-medium block">
+                  Your Message <span className="text-brand-pinkDeep">*</span>
                 </label>
                 <textarea
                   id="message"
@@ -343,21 +345,21 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   placeholder="Share details regarding job opening, interview schedule, or project inquiry..."
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-navy-850 border border-slate-800 focus:border-brand-purple focus:ring-1 focus:ring-brand-purple text-white text-xs placeholder:text-slate-500 transition-colors resize-none"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-pastel-cream border border-pastel-lavender focus:border-brand-pink focus:ring-2 focus:ring-pastel-blush focus:outline-none text-ink-950 text-xs placeholder:text-ink-500 transition-colors resize-none"
                 ></textarea>
               </div>
 
               {/* Status Alert */}
               {formStatus === 'success' && (
-                <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-xs flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+                <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2 font-medium">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
                   <span>{statusMessage}</span>
                 </div>
               )}
 
               {formStatus === 'error' && (
-                <div className="p-3 rounded-xl bg-rose-950/40 border border-rose-500/30 text-rose-300 text-xs flex items-center gap-2">
-                  <AlertCircle className="w-4 h-4 text-rose-400 flex-shrink-0" />
+                <div className="p-3 rounded-xl bg-pastel-blush/45 border border-brand-pink text-brand-pinkDeep text-xs flex items-center gap-2 font-medium">
+                  <AlertCircle className="w-4 h-4 text-brand-pinkDeep flex-shrink-0" />
                   <span>{statusMessage}</span>
                 </div>
               )}
@@ -366,7 +368,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenLinkedInModal }) => {
               <button
                 type="submit"
                 disabled={formStatus === 'submitting'}
-                className="w-full flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-brand-violet to-brand-blue hover:from-brand-purple hover:to-brand-cyan shadow-glow-purple disabled:opacity-50 transition-all active:scale-98"
+                className="btn-primary w-full flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-xs font-semibold disabled:opacity-50 active:scale-98"
               >
                 <Send className="w-4 h-4" />
                 <span>{formStatus === 'submitting' ? 'Transmitting Message...' : 'Submit Message'}</span>

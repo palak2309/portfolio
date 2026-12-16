@@ -17,10 +17,12 @@ export const App: React.FC = () => {
   const [isLinkedInModalOpen, setIsLinkedInModalOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-navy-950 text-slate-100 flex flex-col relative selection:bg-brand-purple/30 selection:text-white">
-      {/* Global Ambient Glow Overlays */}
-      <div className="fixed top-0 left-1/4 w-96 h-96 bg-brand-violet/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
-      <div className="fixed bottom-1/3 right-10 w-96 h-96 bg-brand-blue/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+    <div className="min-h-screen bg-pastel-cream text-ink-900 flex flex-col relative selection:bg-pastel-blush/60 selection:text-ink-950">
+      {/* Global Ambient Pastel Glow Overlays */}
+      <div className="fixed top-0 left-1/4 w-[420px] h-[420px] bg-pastel-blush/40 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+      <div className="fixed top-1/3 right-10 w-[380px] h-[380px] bg-pastel-lavender/45 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+      <div className="fixed bottom-1/4 left-10 w-[360px] h-[360px] bg-pastel-peach/35 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+      <div className="fixed bottom-10 right-1/4 w-[320px] h-[320px] bg-pastel-blue/35 rounded-full blur-[140px] pointer-events-none -z-10"></div>
 
       {/* Top Navbar */}
       <Navbar onOpenResumeModal={() => setIsResumeModalOpen(true)} />

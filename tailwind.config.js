@@ -4,24 +4,38 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
-  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        navy: {
-          950: '#060911',
-          900: '#0a0e1a',
-          850: '#0e1424',
-          800: '#131b2e',
-          750: '#18223b',
-          700: '#1e2b49',
+        pastel: {
+          cream: '#FFF9FC',
+          blush: '#F8C8DC',
+          rose: '#EFA3C8',
+          lavender: '#DCD0FF',
+          purple: '#B9A0E8',
+          peach: '#FFD6C2',
+          blue: '#C9E4F5',
+        },
+        ink: {
+          950: '#171324',
+          900: '#211B33',
+          800: '#352D4D',
+          700: '#4F4668',
+          600: '#6C6285',
+          500: '#8A80A3',
         },
         brand: {
-          purple: '#8b5cf6',
-          violet: '#7c3aed',
-          blue: '#3b82f6',
-          cyan: '#06b6d4',
-          indigo: '#6366f1',
+          pink: '#D14B8F',
+          pinkDeep: '#B33575',
+          rose: '#EFA3C8',
+          blush: '#F8C8DC',
+          lavender: '#DCD0FF',
+          purple: '#8A67D2',
+          softPurple: '#B9A0E8',
+          peach: '#FFD6C2',
+          peachDeep: '#C96A42',
+          blue: '#4A89B8',
+          pastelBlue: '#C9E4F5',
         }
       },
       fontFamily: {
@@ -29,13 +43,14 @@ export default {
         mono: ['JetBrains Mono', 'Fira Code', 'Consolas', 'monospace'],
       },
       boxShadow: {
-        'glow-purple': '0 0 25px -5px rgba(139, 92, 246, 0.3)',
-        'glow-blue': '0 0 25px -5px rgba(59, 130, 246, 0.3)',
-        'glow-combo': '0 0 35px -5px rgba(139, 92, 246, 0.25), 0 0 20px -5px rgba(6, 182, 212, 0.2)',
+        'glow-pink': '0 10px 30px -6px rgba(239, 163, 200, 0.55), 0 4px 12px -4px rgba(209, 75, 143, 0.25)',
+        'glow-lavender': '0 10px 30px -6px rgba(185, 160, 232, 0.45)',
+        'glow-combo': '0 16px 40px -10px rgba(239, 163, 200, 0.45), 0 8px 24px -8px rgba(185, 160, 232, 0.35)',
+        'card-soft': '0 6px 24px -8px rgba(33, 27, 51, 0.08), 0 2px 6px -2px rgba(239, 163, 200, 0.18)',
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'hero-glow': 'radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.15), rgba(59, 130, 246, 0.08) 40%, transparent 70%)',
+        'hero-glow': 'radial-gradient(circle at 50% 25%, rgba(248, 200, 220, 0.45), rgba(220, 208, 255, 0.32) 45%, rgba(255, 214, 194, 0.2) 70%, transparent 85%)',
       }
     },
   },
