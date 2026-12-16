@@ -70,10 +70,19 @@ export interface Certification {
   iconType: 'redhat' | 'ibm' | 'google';
 }
 
+export interface SkillItem {
+  name: string;
+  icon?: string;
+  highlight?: boolean;
+  projects?: ('auto-audit' | 'token-estate' | 'smart-metro-analytics')[];
+  context: string;
+  certificationTitle?: string;
+}
+
 export interface SkillCategory {
   category: string;
   description: string;
-  skills: { name: string; icon?: string; highlight?: boolean }[];
+  skills: SkillItem[];
 }
 
 export const PORTFOLIO_DATA = {
@@ -121,61 +130,257 @@ export const PORTFOLIO_DATA = {
 
   skills: [
     {
-      category: 'Programming',
-      description: 'Core languages for backend services, algorithms, and data logic',
+      category: 'Programming Languages',
+      description: 'Core languages for object-oriented software, algorithms, and systems logic',
       skills: [
-        { name: 'Python', highlight: true },
-        { name: 'C', highlight: false },
-      ],
-    },
-    {
-      category: 'Databases',
-      description: 'Relational data modeling, SQL queries, and NoSQL stores',
-      skills: [
-        { name: 'SQL', highlight: true },
-        { name: 'PL/SQL', highlight: false },
-        { name: 'PostgreSQL', highlight: true },
-        { name: 'MongoDB', highlight: false },
+        {
+          name: 'Python',
+          highlight: true,
+          context: 'Certified in Python Programming with Red Hat (AD141 – RHA, 32 Credit Hours) and applied in algorithmic coursework and scripting.',
+          certificationTitle: 'Python Programming with Red Hat (AD141 – RHA)',
+        },
+        {
+          name: 'Java',
+          highlight: true,
+          context: 'Practised Object-Oriented Programming (OOP), data structures, collections, and core Java application development.',
+        },
+        {
+          name: 'C',
+          highlight: false,
+          context: 'B.Sc. Computer Science foundation in structured programming, pointers, and memory fundamentals.',
+        },
       ],
     },
     {
       category: 'Web Development',
-      description: 'Full-stack web applications, component architecture, and modern APIs',
+      description: 'Responsive user interfaces, component architecture, and interactive charts',
       skills: [
-        { name: 'React', highlight: true },
-        { name: 'TypeScript', highlight: true },
-        { name: 'JavaScript', highlight: false },
-        { name: 'Node.js', highlight: true },
-        { name: 'Express', highlight: false },
-        { name: 'HTML5', highlight: false },
-        { name: 'CSS3 / Tailwind', highlight: true },
+        {
+          name: 'React',
+          highlight: true,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'Built component-driven SPA dashboards, role-based views, and interactive Web3/audit workflows.',
+        },
+        {
+          name: 'TypeScript',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Enforced type-safe financial schemas, strict API contracts, and clean UI component props.',
+        },
+        {
+          name: 'JavaScript',
+          highlight: false,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'ES6+ application logic, asynchronous smart contract calls, and browser DOM scripting.',
+        },
+        {
+          name: 'HTML5',
+          highlight: false,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'Semantic document structure, accessible forms, and SEO metadata.',
+        },
+        {
+          name: 'CSS3 / Tailwind',
+          highlight: true,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'Responsive utility-first layouts, custom design tokens, and polished pastel UI surfaces.',
+        },
+        {
+          name: 'Recharts',
+          highlight: false,
+          projects: ['auto-audit'],
+          context: 'Visualized invoiced vs. detected financial exposure and category leakage distributions.',
+        },
+      ],
+    },
+    {
+      category: 'Backend & API Development',
+      description: 'Server runtimes, REST endpoints, serverless workers, and authentication',
+      skills: [
+        {
+          name: 'Node.js',
+          highlight: true,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'JavaScript runtime powering backend tooling, contract deployment scripts, and API workflows.',
+        },
+        {
+          name: 'Express',
+          highlight: false,
+          context: 'Practised building modular REST API routes, request validation middleware, and JSON handlers.',
+        },
+        {
+          name: 'Cloudflare Workers',
+          highlight: true,
+          projects: ['token-estate'],
+          context: 'Serverless edge runtime hosting the deployed TokenEstate application and API endpoints.',
+        },
+        {
+          name: 'Supabase Auth & RBAC',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Implemented authentication flows, workspace sessions, and role-based access control.',
+        },
+      ],
+    },
+    {
+      category: 'Databases',
+      description: 'Relational data modeling, SQL queries, and NoSQL document stores',
+      skills: [
+        {
+          name: 'SQL',
+          highlight: true,
+          projects: ['auto-audit', 'smart-metro-analytics'],
+          context: 'Complex joins, financial reconciliation queries, and transit dataset validation.',
+        },
+        {
+          name: 'PL/SQL',
+          highlight: false,
+          context: 'Database Management Systems coursework covering stored procedures, cursors, and triggers.',
+        },
+        {
+          name: 'PostgreSQL',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Primary relational database storing invoices, vendor payments, contracts, and leak cases.',
+        },
+        {
+          name: 'MongoDB',
+          highlight: false,
+          context: 'Practised NoSQL document schema design and CRUD querying alongside relational DBMS.',
+        },
+      ],
+    },
+    {
+      category: 'AI & Data Technologies',
+      description: 'LLM integration, dimensional warehousing, and automated data pipelines',
+      skills: [
+        {
+          name: 'Vercel AI SDK',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Generates structured audit recommendations and explainable leakage findings via LLMs.',
+        },
+        {
+          name: 'Generative AI',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Accredited via IBM SkillsBuild (Generative AI in Action) and applied in AI-assisted financial auditing.',
+          certificationTitle: 'Generative AI in Action',
+        },
+        {
+          name: 'Star Schema',
+          highlight: true,
+          projects: ['smart-metro-analytics'],
+          context: 'Engineered a Kimball Star Schema linking Fact_Metro_Operations across 5 dimension tables.',
+        },
+        {
+          name: 'DAX',
+          highlight: false,
+          projects: ['smart-metro-analytics'],
+          context: 'Calculated passenger throughput, corridor splits, and distance-based fare yield measures.',
+        },
+        {
+          name: 'Data Modeling',
+          highlight: false,
+          projects: ['smart-metro-analytics', 'auto-audit'],
+          context: 'Structured raw CSV exports and invoice datasets into clean analytical tables.',
+        },
       ],
     },
     {
       category: 'Data Analytics',
-      description: 'Business intelligence, dimensional warehousing, and visual reporting',
+      description: 'Business intelligence dashboards, KPI reporting, and insight extraction',
       skills: [
-        { name: 'Power BI', highlight: true },
-        { name: 'Data Visualisation', highlight: true },
+        {
+          name: 'Power BI',
+          highlight: true,
+          projects: ['smart-metro-analytics'],
+          context: 'Built a 9-visual interactive transit intelligence dashboard over 54,882+ passenger records.',
+        },
+        {
+          name: 'Data Visualisation',
+          highlight: true,
+          projects: ['smart-metro-analytics', 'auto-audit'],
+          context: 'Designed spatial-temporal heatmaps, decomposition trees, and financial exposure charts.',
+        },
       ],
     },
     {
       category: 'Blockchain',
-      description: 'Smart contracts, token standards, and EVM testing environments',
+      description: 'Smart contracts, ERC-1155 token standards, and EVM testing suites',
       skills: [
-        { name: 'Solidity', highlight: true },
-        { name: 'Smart Contracts', highlight: true },
-        { name: 'OpenZeppelin', highlight: false },
-        { name: 'Hardhat', highlight: false },
+        {
+          name: 'Solidity',
+          highlight: true,
+          projects: ['token-estate'],
+          context: 'Authored ERC-1155 tokenisation, compliance eligibility, and staking smart contracts.',
+        },
+        {
+          name: 'Smart Contracts',
+          highlight: true,
+          projects: ['token-estate'],
+          context: 'Implemented access control, transfer safeguards, and emergency pause mechanisms.',
+        },
+        {
+          name: 'OpenZeppelin',
+          highlight: false,
+          projects: ['token-estate'],
+          context: 'Leveraged battle-tested ERC-1155 and AccessControl base contract implementations.',
+        },
+        {
+          name: 'Hardhat',
+          highlight: false,
+          projects: ['token-estate'],
+          context: 'Local EVM compilation, deployment scripts, and smart contract test execution.',
+        },
+        {
+          name: 'Ethers.js',
+          highlight: false,
+          projects: ['token-estate'],
+          context: 'Wallet connectivity, MST network switching, and client-side contract interactions.',
+        },
       ],
     },
     {
-      category: 'Tools & Cloud',
-      description: 'Version control, collaborative workflows, and BaaS platforms',
+      category: 'Developer Tools & Cloud',
+      description: 'Version control, cloud deployment, BaaS platforms, and build tooling',
       skills: [
-        { name: 'Git', highlight: true },
-        { name: 'GitHub', highlight: true },
-        { name: 'Supabase', highlight: true },
+        {
+          name: 'Git',
+          highlight: true,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'Source version control, clean branching workflows, and commit tracking across all projects.',
+        },
+        {
+          name: 'GitHub',
+          highlight: true,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'Code repository hosting and automated Git-to-Vercel deployment pipelines.',
+        },
+        {
+          name: 'Supabase',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Hosted PostgreSQL database, workspace tenancy, and authentication backend.',
+        },
+        {
+          name: 'Vercel',
+          highlight: true,
+          projects: ['auto-audit'],
+          context: 'Production cloud hosting and continuous Git deployment for AutoAudit and this portfolio.',
+        },
+        {
+          name: 'Vite',
+          highlight: false,
+          projects: ['auto-audit', 'token-estate'],
+          context: 'Fast TypeScript bundling and development server for React applications.',
+        },
+        {
+          name: 'Vitest',
+          highlight: false,
+          projects: ['token-estate'],
+          context: 'Automated unit and smart contract verification test suite.',
+        },
       ],
     },
   ] as SkillCategory[],
