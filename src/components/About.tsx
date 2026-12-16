@@ -52,7 +52,7 @@ export const About: React.FC = () => {
                 <CheckCircle className="w-4 h-4 text-brand-pink flex-shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-xs font-semibold text-ink-950">Grounded & Transparent</h4>
-                  <p className="text-[12px] text-ink-700">Clear attribution of team contributions and prototype boundaries.</p>
+                  <p className="text-[12px] text-ink-700">Clear attribution of project scope and prototype boundaries.</p>
                 </div>
               </div>
 

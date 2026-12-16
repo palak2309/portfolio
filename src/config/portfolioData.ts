@@ -43,7 +43,7 @@ export interface Project {
   liveUrl?: string;
   technologies: string[];
   description: string;
-  teamDisclaimer?: string;
+  projectNote?: string;
   legalDisclaimer?: string;
   features: string[];
   screenshotUrl: string;
@@ -185,7 +185,7 @@ export const PORTFOLIO_DATA = {
       id: 'auto-audit',
       title: 'AutoAudit – AI-Assisted Financial Leakage Detection',
       subtitle: 'Full-Stack Financial Audit Platform with AI Discrepancy Detection',
-      type: 'Team Project',
+      type: 'Individual Project',
       badgeColor: 'purple',
       githubUrl: 'https://github.com/palak2309/Auto_audit',
       liveUrl: 'https://auto-audit-nu.vercel.app/',
@@ -197,9 +197,9 @@ export const PORTFOLIO_DATA = {
       ],
       technologies: ['React', 'TypeScript', 'Supabase (PostgreSQL)', 'Tailwind CSS', 'Vercel AI SDK', 'Recharts'],
       description:
-        'A team-built financial auditing web platform that imports vendor invoice and payment data from Xero, QuickBooks Online, and Zoho Books to detect financial leakage, compliance anomalies, and overdue liabilities.',
-      teamDisclaimer:
-        'Collaborative team project. Includes LLM-generated findings via the Vercel AI SDK and rule-based checks. AI coding tools were used for parts of development.',
+        'An individually developed financial auditing web platform that imports vendor invoice and payment data from Xero, QuickBooks Online, and Zoho Books to detect financial leakage, compliance anomalies, and overdue liabilities.',
+      projectNote:
+        'Individual full-stack project. Includes LLM-generated findings via the Vercel AI SDK and rule-based checks. AI coding tools were used for parts of development.',
       features: [
         'Vendor invoice and payment data import from Xero, QuickBooks Online, and Zoho Books',
         'Rule-based detection engine for duplicate invoices, duplicate payments, and overpayments',
@@ -214,7 +214,7 @@ export const PORTFOLIO_DATA = {
       id: 'token-estate',
       title: 'TokenEstate – MST Blockchain Real-Estate Tokenisation',
       subtitle: 'ERC-1155 Multi-Token Architecture & Cryptographic Verification Prototype',
-      type: 'Team Prototype / MVP',
+      type: 'Individual Prototype / MVP',
       badgeColor: 'blue',
       githubUrl: 'https://github.com/palak2309/MST-Tokenisation-',
       liveUrl: 'https://palak2309-mst-tokenisation.tokenestate-palak2309.workers.dev',
@@ -225,9 +225,9 @@ export const PORTFOLIO_DATA = {
       ],
       technologies: ['Solidity', 'OpenZeppelin', 'Hardhat', 'Vitest', 'Ethers.js', 'React', 'Cloudflare Workers'],
       description:
-        'A team-built demo MVP for the MST Blockchain Buildathon representing real-estate units as ERC-1155 tokens. Deployed on MST testnet and mainnet (demo units only).',
-      teamDisclaimer:
-        'Collaborative team prototype for the MST Blockchain Buildathon. AI coding tools were used for parts of development.',
+        'An individually built demo MVP for the MST Blockchain Buildathon representing real-estate units as ERC-1155 tokens. Deployed on MST testnet and mainnet (demo units only).',
+      projectNote:
+        'Individual prototype developed for the MST Blockchain Buildathon. AI coding tools were used for parts of development.',
       legalDisclaimer:
         'Prototype only. It does not represent actual property ownership or a licensed investment offering.',
       features: [
@@ -243,7 +243,7 @@ export const PORTFOLIO_DATA = {
       id: 'smart-metro-analytics',
       title: 'Smart Metro Analytics – Power BI Dashboard',
       subtitle: 'Enterprise Transit Business Intelligence & Kimball Star Schema Data Warehouse',
-      type: 'Data Analytics Project',
+      type: 'Individual Analytics Project',
       badgeColor: 'amber',
       githubUrl: 'https://github.com/palak2309',
       screenshotUrl: '/images/smart-metro-dashboard.png',
@@ -253,7 +253,9 @@ export const PORTFOLIO_DATA = {
       ],
       technologies: ['Power BI', 'CSV Datasets', 'Star Schema', 'DAX', 'Data Modeling'],
       description:
-        'An end-to-end transit analytics dashboard built from raw automated fare collection (AFC) and train operation CSV datasets. Features a production-grade Kimball Star Schema modeling ridership throughput, corridor demand splits, and revenue yields.',
+        'An end-to-end individual transit analytics dashboard built from raw automated fare collection (AFC) and train operation CSV datasets. Features a production-grade Kimball Star Schema modeling ridership throughput, corridor demand splits, and revenue yields.',
+      projectNote:
+        'Individual Power BI data warehousing and analytics project built on raw CSV transit datasets.',
       metrics: [
         { label: 'Network Stations', value: '18 Stations' },
         { label: 'Passenger Throughput', value: '54,882+ Riders' },

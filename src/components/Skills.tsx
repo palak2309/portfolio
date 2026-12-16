@@ -81,7 +81,7 @@ export const Skills: React.FC = () => {
           Technical <span className="text-gradient-purple-blue">Skills & Tooling</span>
         </h2>
         <p className="text-ink-700 text-sm sm:text-base leading-relaxed">
-          Cleanly structured stack developed through academic coursework, independent engineering, and practical team prototypes.
+          Cleanly structured stack developed through academic coursework, independent engineering, and practical individual prototypes.
         </p>
 
         {/* Category Filter Pills */}

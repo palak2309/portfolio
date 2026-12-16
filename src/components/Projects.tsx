@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { 
   FolderGit2, 
   ExternalLink, 
-  Users, 
+  User, 
   Sparkles, 
   CheckCircle2, 
   Maximize2,
@@ -258,10 +258,10 @@ export const Projects: React.FC = () => {
                         {project.type}
                       </span>
 
-                      {project.teamDisclaimer && (
+                      {project.projectNote && (
                         <span className="inline-flex items-center gap-1 text-[11px] font-mono text-ink-700 bg-white/80 px-2.5 py-0.5 rounded-md border border-pastel-lavender">
-                          <Users className="w-3 h-3 text-brand-pink" />
-                          Team Scope
+                          <User className="w-3 h-3 text-brand-pink" />
+                          Solo Build
                         </span>
                       )}
                     </div>
@@ -284,11 +284,11 @@ export const Projects: React.FC = () => {
                       </div>
                     )}
 
-                    {/* Team Disclaimer Notice */}
-                    {project.teamDisclaimer && (
+                    {/* Individual Project Note */}
+                    {project.projectNote && (
                       <div className="p-2.5 rounded-xl bg-white/80 border border-pastel-lavender/80 text-[11px] text-ink-700 flex items-start gap-2">
                         <Info className="w-3.5 h-3.5 text-brand-purple shrink-0 mt-0.5" />
-                        <span className="leading-normal">{project.teamDisclaimer}</span>
+                        <span className="leading-normal">{project.projectNote}</span>
                       </div>
                     )}
 
