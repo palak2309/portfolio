@@ -27,11 +27,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onOpenLinkedInMod
       id="hero" 
       className="relative min-h-[92vh] flex items-center justify-center pt-28 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden bg-radial-grid"
     >
-      {/* Background Pastel Radial Glow & Subtle Decorative Accents */}
+      {/* Background Pastel Radial Glow */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[460px] bg-gradient-to-tr from-pastel-blush/55 via-pastel-lavender/45 to-pastel-peach/45 rounded-full blur-[110px] pointer-events-none"></div>
       <div className="absolute -bottom-10 left-10 w-80 h-80 bg-pastel-blue/50 rounded-full blur-[95px] pointer-events-none"></div>
-      <div className="hidden lg:block absolute top-28 right-16 w-24 h-24 rounded-full border border-pastel-rose/50 bg-pastel-blush/15 pointer-events-none"></div>
-      <div className="hidden lg:block absolute bottom-24 left-16 w-16 h-16 rounded-2xl rotate-12 border border-pastel-purple/40 bg-pastel-lavender/20 pointer-events-none"></div>
 
       <div className="relative max-w-5xl mx-auto w-full text-center space-y-8">
         
