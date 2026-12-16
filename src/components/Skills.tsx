@@ -622,13 +622,6 @@ export const Skills: React.FC = () => {
           );
         })}
       </div>
-
-      {/* Recruiter Evaluation Note */}
-      <div className="mt-8 p-4 rounded-2xl bg-gradient-to-r from-pastel-cream via-white to-pastel-lavender/25 border border-pastel-blush text-center max-w-2xl mx-auto shadow-sm">
-        <p className="text-xs text-ink-700">
-          <strong className="text-ink-950">Honest Evaluation Policy:</strong> This portfolio does not employ arbitrary proficiency percentages or misleading skill bars. Every listed technology is anchored by code repositories, projects, or certified curriculum completion.
-        </p>
-      </div>
     </section>
   );
 };
