@@ -388,31 +388,30 @@ export const PORTFOLIO_DATA = {
   projects: [
     {
       id: 'auto-audit',
-      title: 'AutoAudit – AI-Assisted Financial Leakage Detection',
-      subtitle: 'Full-Stack Financial Audit Platform with AI Discrepancy Detection',
+      title: 'AutoAudit – Business Dashboard & AI Leakage Control',
+      subtitle: 'All-in-One Billing, Inventory, ERP & Automated Financial Audit Platform',
       type: 'Individual Project',
       badgeColor: 'purple',
       githubUrl: 'https://github.com/palak2309/Auto_audit',
       liveUrl: 'https://auto-audit-nu.vercel.app/',
-      screenshotUrl: '/images/autoaudit-dashboard.png',
-      screenshotCaption: 'Actual Working AutoAudit Dashboard — Financial Control Center & AI Findings (auto-audit-nu.vercel.app)',
+      screenshotUrl: '/images/autoaudit-dashboard.jpg',
+      screenshotCaption: 'AutoAudit Business Dashboard — Live Sales, Purchases, Liquidity, Inventory & Audit Protection (auto-audit-nu.vercel.app)',
       additionalScreenshots: [
         { title: 'Financial Leaks Register', url: '/images/autoaudit-leaks.png' },
-        { title: 'Live Landing Page', url: '/images/autoaudit-live.png' },
+        { title: 'Live Sign-In Portal', url: '/images/autoaudit-live.png' },
       ],
       technologies: ['React', 'TypeScript', 'Supabase (PostgreSQL)', 'Tailwind CSS', 'Vercel AI SDK', 'Recharts'],
       description:
-        'An individually developed financial auditing web platform that imports vendor invoice and payment data from Xero, QuickBooks Online, and Zoho Books to detect financial leakage, compliance anomalies, and overdue liabilities.',
+        'An individually developed business, billing, and financial auditing platform tracking sales, purchases, cash & bank balances, inventory levels, and ERP ledgers (Xero, QuickBooks Online, Zoho Books) while detecting duplicate invoices, overpayments, and financial leakage.',
       projectNote:
-        'Individual full-stack project. Includes LLM-generated findings via the Vercel AI SDK and rule-based checks. AI coding tools were used for parts of development.',
+        'Individual full-stack project. Includes LLM-generated findings via the Vercel AI SDK and deterministic rule-based checks. AI coding tools were used for parts of development.',
       features: [
-        'Vendor invoice and payment data import from Xero, QuickBooks Online, and Zoho Books',
-        'Rule-based detection engine for duplicate invoices, duplicate payments, and overpayments',
-        'Overdue liability reconciliation and anomaly alerts',
-        'LLM-generated audit summaries and discrepancy findings via Vercel AI SDK',
+        'Real-time Business Dashboard tracking sales, purchases, net profit, and cash/bank balances',
+        'Sales billing, invoices & quotes, purchase bills, customers, suppliers, and inventory health tracking',
+        'Deterministic detection engine for duplicate invoices, duplicate payments, and overpayments',
+        'LLM-generated audit insights, recovery workflows, and GST/CSV reports via Vercel AI SDK',
+        'ERP integrations (Xero, QuickBooks Online, Zoho Books) with AES-256 encrypted sync',
         'Supabase authentication and role-based access control (RBAC)',
-        'Interactive financial metrics and trend analysis using Recharts dashboards',
-        'Clean CSV report export for auditing workflows',
       ],
     },
     {
