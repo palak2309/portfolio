@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, ArrowUp, Code2, ShieldCheck } from 'lucide-react';
+import { Mail, ArrowUp, Code2 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 import { PORTFOLIO_DATA } from '../config/portfolioData';
 
@@ -144,13 +144,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenResumeModal, onOpenLinkedI
 
         </div>
 
-        {/* Bottom Credits & Verification Line */}
-        <div className="pt-8 border-t border-pastel-blush/70 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-ink-600">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>Honest & Verified Developer Portfolio &bull; Class of 2027</span>
-          </div>
-
+        {/* Bottom Credits Line */}
+        <div className="pt-8 border-t border-pastel-blush/70 flex items-center justify-center text-xs font-mono text-ink-600">
           <div className="flex items-center gap-1.5 text-ink-600">
             <Code2 className="w-3.5 h-3.5 text-brand-purple" />
             <span>Engineered with React, TypeScript & Tailwind CSS</span>
